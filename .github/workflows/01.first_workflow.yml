@@ -1,0 +1,10 @@
+name: first_workflow
+on:[push]
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - 
+
+      - name: Run a simple script
+        run: echo "Hello, World!"
